@@ -68,7 +68,7 @@ mcp dev <server_name.py>
 # install a server
 mcp install
 ``` 
-* FastMCP is a high-level Python framework built on the of MCP SKD
+* FastMCP is a high-level Python framework built on the MCP SDK
 
 ```bash
 uv add fastmcp
