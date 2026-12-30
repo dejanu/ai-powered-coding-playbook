@@ -15,7 +15,7 @@ What is the fundamental limitation of language models that necessitates the use 
 LLM can only process text input/output and cannot directly interact with external systems.
 ```
 
-### [Claude code in action](https://anthropic.skilljar.com/claude-code-in-action)
+### [Claude code in action](https://academy.claude.com/courses/claude-code-in-action)
 
 Claude code a coding assistant: is essentially a sophisticated **API client** that orchestrates the conversation between **you, the LLM, and your codebase**.
 

@@ -1,6 +1,6 @@
 # AI playbooks
 
-📍 Repo map:
+🗺️ Repo map:
 
 * [anthropic_skilljar](https://github.com/dejanu/ai-powered-coding-playbook/blob/main/anthropic_skilljar/notes.md) resources
 * [mcp demos](https://github.com/dejanu/ai-powered-coding-playbook/blob/main/mcp/notes.md) resources
