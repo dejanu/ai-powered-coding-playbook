@@ -6,8 +6,6 @@
 * [mcp demos](https://github.com/dejanu/ai-powered-coding-playbook/blob/main/mcp/notes.md) resources
 * [prompt_examples](https://github.com/dejanu/ai-powered-coding-playbook/blob/main/prompts/notes.md)
 
-📍 AI-enabled repo [taskapp](https://github.com/dejanu/taskapp)
-
 ## Papers
 * [On the Opportunities and Risks of Foundation Models](https://arxiv.org/pdf/2108.07258)
 * [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
